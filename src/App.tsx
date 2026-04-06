@@ -11,6 +11,8 @@ function App() {
         <div>
             <h1>React Vexflow Example</h1>
 
+            <h1>Super Basic Score Example</h1>
+            <ScoreBasic />
 
             <h4>Dynamic Score Component: C Major Scale</h4>
             <Score scale={CMajorScale} />
